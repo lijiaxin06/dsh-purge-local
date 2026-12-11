@@ -1,0 +1,5 @@
+﻿# 跨平台保持 LF 的文本类型（.js 不做转换：client.js 是 500KB+ 压缩产物，避免动到内部字节）
+*.sh text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf

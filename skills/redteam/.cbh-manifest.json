@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "upstream": "https://github.com/elementalsouls/Claude-BugHunter",
+  "license": "content CC BY 4.0 / code MIT",
+  "generated_at": "2026-12-10T14:52:09.504Z",
+  "generated": [
+    {
+      "name": "apk-redteam-pipeline",
+      "label": "安卓 APK 红队流水线"
+    },
+    {
+      "name": "bb-local-toolkit",
+      "label": "赏金本地工具箱"
+    },
+    {
+      "name": "bb-methodology",
+      "label": "赏金方法论（6 阶段）"
+    },
+    {
+      "name": "bug-bounty",
+      "label": "赏金作业规程"
+    },
+    {
+      "name": "bugcrowd-reporting",
+      "label": "Bugcrowd 报告与 VRT"
+    },
+    {
+      "name": "cloud-iam-deep",
+      "label": "云 IAM 深度（凭据后升级）"
+    },
+    {
+      "name": "enterprise-vpn-attack",
+      "label": "企业 VPN 设备攻击（Cisco/Fortinet/Citrix/Pulse）"
+    },
+    {
+      "name": "evidence-hygiene",
+      "label": "证据卫生（脱敏/去 PII）"
+    },
+    {
+      "name": "exploit-completion",
+      "label": "利用完成度（打到可证明）"
+    },
+    {
+      "name": "hunt-api-misconfig",
+      "label": "API 配置错误"
+    },
+    {
+      "name": "hunt-aspnet",
+      "label": "ASP.NET / NTLM 面"
+    },
+    {
+      "name": "hunt-ato",
+      "label": "账号接管 ATO"
+    },
+    {
+      "name": "hunt-auth-bypass",
+      "label": "认证绕过"
+    },
+    {
+      "name": "hunt-brute-force",
+      "label": "爆破与限速绕过"
+    },
+    {
+      "name": "hunt-business-logic",
+      "label": "业务逻辑漏洞"
+    },
+    {
+      "name": "hunt-cache-poison",
+      "label": "Web 缓存投毒"
+    },
+    {
+      "name": "hunt-captcha-bypass",
+      "label": "验证码绕过"
+    },
+    {
+      "name": "hunt-cicd",
+      "label": "CI/CD 与流水线"
+    },
+    {
+      "name": "hunt-clickjacking",
+      "label": "点击劫持"
+    },
+    {
+      "name": "hunt-cloud-misconfig",
+      "label": "云存储/桶配置错误"
+    },
+    {
+      "name": "hunt-cors",
+      "label": "CORS 配置错误"
+    },
+    {
+      "name": "hunt-csrf",
+      "label": "CSRF"
+    },
+    {
+      "name": "hunt-deserialization",
+      "label": "反序列化"
+    },
+    {
+      "name": "hunt-dispatch",
+      "label": "技能分派（上游调度器）"
+    },
+    {
+      "name": "hunt-dom",
+      "label": "DOM XSS / 前端"
+    },
+    {
+      "name": "hunt-exceptional-conditions",
+      "label": "异常条件与报错泄露"
+    },
+    {
+      "name": "hunt-file-upload",
+      "label": "文件上传"
+    },
+    {
+      "name": "hunt-fintech-graphql",
+      "label": "金融 GraphQL"
+    },
+    {
+      "name": "hunt-forgot-password",
+      "label": "找回密码链路"
+    },
+    {
+      "name": "hunt-graphql",
+      "label": "GraphQL"
+    },
+    {
+      "name": "hunt-grpc",
+      "label": "gRPC"
+    },
+    {
+      "name": "hunt-host-header",
+      "label": "Host 头攻击"
+    },
+    {
+      "name": "hunt-html-injection",
+      "label": "HTML 注入"
+    },
+    {
+      "name": "hunt-http-smuggling",
+      "label": "HTTP 请求走私"
+    },
+    {
+      "name": "hunt-idor",
+      "label": "越权 IDOR/BOLA"
+    },
+    {
+      "name": "hunt-jwt-crypto",
+      "label": "JWT 与密钥混淆"
+    },
+    {
+      "name": "hunt-k8s",
+      "label": "Kubernetes / 容器面"
+    },
+    {
+      "name": "hunt-laravel",
+      "label": "Laravel"
+    },
+    {
+      "name": "hunt-ldap",
+      "label": "LDAP 注入"
+    },
+    {
+      "name": "hunt-lfi",
+      "label": "文件包含/读取 LFI"
+    },
+    {
+      "name": "hunt-llm-ai",
+      "label": "LLM/AI 应用攻击"
+    },
+    {
+      "name": "hunt-mfa-bypass",
+      "label": "MFA 绕过"
+    },
+    {
+      "name": "hunt-misc",
+      "label": "杂项兜底"
+    },
+    {
+      "name": "hunt-nextjs",
+      "label": "Next.js"
+    },
+    {
+      "name": "hunt-nodejs",
+      "label": "Node.js"
+    },
+    {
+      "name": "hunt-nosqli",
+      "label": "NoSQL 注入"
+    },
+    {
+      "name": "hunt-ntlm-info",
+      "label": "NTLM 信息泄露"
+    },
+    {
+      "name": "hunt-oauth",
+      "label": "OAuth / OIDC"
+    },
+    {
+      "name": "hunt-open-redirect",
+      "label": "开放重定向"
+    },
+    {
+      "name": "hunt-race-condition",
+      "label": "条件竞争"
+    },
+    {
+      "name": "hunt-rag-vector",
+      "label": "RAG / 向量库"
+    },
+    {
+      "name": "hunt-rce",
+      "label": "命令注入与 RCE"
+    },
+    {
+      "name": "hunt-saml",
+      "label": "SAML / SSO"
+    },
+    {
+      "name": "hunt-session",
+      "label": "会话与令牌生命周期"
+    },
+    {
+      "name": "hunt-shadow-api",
+      "label": "影子 API / 老版本接口"
+    },
+    {
+      "name": "hunt-sharepoint",
+      "label": "SharePoint"
+    },
+    {
+      "name": "hunt-source-leak",
+      "label": "源码与密钥泄露"
+    },
+    {
+      "name": "hunt-spa-api",
+      "label": "SPA 前端接口面"
+    },
+    {
+      "name": "hunt-springboot",
+      "label": "Spring Boot / Actuator"
+    },
+    {
+      "name": "hunt-sqli",
+      "label": "SQL 注入"
+    },
+    {
+      "name": "hunt-ssrf",
+      "label": "SSRF"
+    },
+    {
+      "name": "hunt-ssti",
+      "label": "模板注入 SSTI"
+    },
+    {
+      "name": "hunt-subdomain",
+      "label": "子域接管"
+    },
+    {
+      "name": "hunt-tls-network",
+      "label": "TLS / DNS / 邮件认证"
+    },
+    {
+      "name": "hunt-websocket",
+      "label": "WebSocket"
+    },
+    {
+      "name": "hunt-xss",
+      "label": "XSS"
+    },
+    {
+      "name": "hunt-xxe",
+      "label": "XXE"
+    },
+    {
+      "name": "ios-redteam-pipeline",
+      "label": "iOS 红队流水线"
+    },
+    {
+      "name": "m365-entra-attack",
+      "label": "M365 / Entra ID 攻击链"
+    },
+    {
+      "name": "meme-coin-audit",
+      "label": "Meme 币合约审计"
+    },
+    {
+      "name": "mid-engagement-ir-detection",
+      "label": "演练中被蓝队发现的迹象"
+    },
+    {
+      "name": "offensive-osint",
+      "label": "攻击性 OSINT"
+    },
+    {
+      "name": "okta-attack",
+      "label": "Okta 攻击链"
+    },
+    {
+      "name": "osint-methodology",
+      "label": "OSINT 方法论"
+    },
+    {
+      "name": "recon-scope-triage",
+      "label": "侦察范围与分级"
+    },
+    {
+      "name": "redteam-mindset",
+      "label": "红队心态与纪律"
+    },
+    {
+      "name": "redteam-report-template",
+      "label": "红队交付物模板"
+    },
+    {
+      "name": "regression-hunting",
+      "label": "回归面狩猎（新上线差异）"
+    },
+    {
+      "name": "report-writing",
+      "label": "报告写作"
+    },
+    {
+      "name": "security-arsenal",
+      "label": "工具与命令弹药库"
+    },
+    {
+      "name": "supply-chain-attack-recon",
+      "label": "供应链侦察"
+    },
+    {
+      "name": "triage-validation",
+      "label": "三分类与 7 问闸门"
+    },
+    {
+      "name": "vmware-vcenter-attack",
+      "label": "vCenter / Workspace ONE"
+    },
+    {
+      "name": "web2-recon",
+      "label": "Web 侦察"
+    },
+    {
+      "name": "web3-audit",
+      "label": "Web3 审计"
+    }
+  ]
+}
